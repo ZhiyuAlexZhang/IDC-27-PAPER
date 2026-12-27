@@ -15,3 +15,10 @@ build/
 
 # stray root build (all output belongs in build/)
 /main.pdf
+
+# Local-only build and editor settings (files stay on this Mac, not in git; same as CHI-27-Paper)
+.latexmkrc
+.vscode/
+*.code-workspace
+scripts/
+rules.md
